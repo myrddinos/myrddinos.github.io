@@ -1,6 +1,6 @@
 ---
 title: A desktop that feels like home
-description: A Debian-compatible, UK-focused desktop operating system with familiar layouts, regional languages and landscapes, and privacy-respecting defaults.
+description: A Debian-compatible, UK & Celtic nations focused desktop operating system with familiar layouts, regional languages and landscapes, and privacy-respecting defaults.
 template: home.html
 hide:
   - navigation
