@@ -1,0 +1,41 @@
+site_description = "System weithredu sy'n gydnaws â Debian, sy'n canolbwyntio ar y DU a'r cenhedloedd Celtaidd, gyda bwrdd gwaith cyfarwydd, ieithoedd a thirluniau rhanbarthol, a rhagosodiadau sy'n parchu preifatrwydd."
+copyright = '&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Cynnwys <a href="/cy/license/">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href="/cy/credits/">Cydnabyddiaethau</a>'
+theme_language = "cy"
+
+[nav]
+"Home" = "Hafan"
+"About" = "Amdanom"
+"Download" = "Lawrlwytho"
+"Documentation" = "Dogfennaeth"
+"Overview" = "Trosolwg"
+"Getting started" = "Dechrau"
+"Architecture" = "Pensaernïaeth"
+"Security and privacy" = "Diogelwch a phreifatrwydd"
+"Building the image" = "Adeiladu'r ddelwedd"
+"Customisation" = "Addasu"
+"Release process" = "Proses rhyddhau"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Cyn-rhyddhad"
+headline = "Bwrdd gwaith sy'n teimlo fel cartref."
+lede = "System weithredu sy'n gydnaws â Debian ac sy'n canolbwyntio ar y DU a'r cenhedloedd Celtaidd, gyda'r tirluniau, yr ieithoedd a'r cynlluniau i gyd-fynd."
+cta_download = "Lawrlwytho a statws rhyddhau"
+cta_docs = "Archwilio'r ddogfennaeth"
+facts_aria = "MyrddinOS ar un olwg"
+credit_label = "Llun"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "sylfaen trixie"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "cyflym a chyfarwydd"
+
+[[hero.facts]]
+value = "9 rhanbarth"
+label = "papur wal dyddiol"
+
+[[hero.facts]]
+value = "Dim"
+label = "telemetreg"

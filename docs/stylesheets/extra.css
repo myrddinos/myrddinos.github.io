@@ -85,6 +85,49 @@
   color: var(--md-accent-fg-color);
 }
 
+/* Language switch ---------------------------------------------------------- */
+
+.mrd-lang-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.1rem;
+  margin-left: 0.35rem;
+  padding: 0.16rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+.mrd-lang-switch a,
+.mrd-lang-switch__current {
+  display: inline-block;
+  padding: 0.22rem 0.4rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.mrd-lang-switch a {
+  color: var(--md-default-fg-color--light);
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.mrd-lang-switch a:hover,
+.mrd-lang-switch a:focus {
+  background: var(--md-default-bg-color--light);
+  color: var(--md-accent-fg-color);
+}
+
+.mrd-lang-switch__current {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
 /* Home hero ---------------------------------------------------------------- */
 
 .mrd-hero {

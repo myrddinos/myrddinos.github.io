@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.myrddinos.org/sitemap.xml
+Sitemap: https://www.myrddinos.org/cy/sitemap.xml

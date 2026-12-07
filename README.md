@@ -15,39 +15,78 @@ Requirements: Python 3.11 or newer and Git.
 python -m venv .venv
 . .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-zensical serve
 ```
 
-The preview server listens on <http://localhost:8000> and rebuilds the site when
-source files change.
-
-To produce the deployable site:
+Build all languages and assemble the complete site:
 
 ```sh
-zensical build --clean
+python i18n/build.py
 ```
 
-The output is written to `site/`, which is excluded from version control.
+The output is written to `site/`, which is excluded from version control. Serve
+the assembled bilingual site locally with:
+
+```sh
+python -m http.server 8000 --directory site
+```
+
+Open <http://localhost:8000>. The English site is at `/` and the Welsh site is at
+`/cy/`.
+
+For English-only live editing, `zensical serve` still works; it does not run the
+translation staging or assemble `/cy/`. Use the build script when you need to
+review the complete bilingual site.
 
 ## Repository layout
 
 ```text
-docs/                     Markdown source, branding assets and styles
+docs/                     English Markdown source, branding assets and styles
   documentation/          Technical documentation
   images/branding/        MyrddinOS logo and wordmark copied from the OS repo
   images/banner/          Web-optimised site imagery
   stylesheets/extra.css   Brand palette, hero and product-page styles
-overrides/                Zensical template overrides (the home page hero)
+i18n/
+  build.py                Builds each language and assembles one Pages artifact
+  cy/
+    site.toml             Welsh metadata, navigation labels and hero copy
+    docs/                 Welsh Markdown overlaid on the English source
+overrides/                Zensical template overrides (home page, header, hreflang)
 .github/workflows/docs.yml  Main-branch build and GitHub Pages deployment
-zensical.toml             Site configuration and navigation
+zensical.toml             Base site configuration and navigation
 ```
 
-## Deployment
+## Localisation
+
+The site uses one repository, one domain and one assembled deployment:
+
+- **English** is the default language at `/`.
+- **Welsh** is built at `/cy/`.
+- Each language has its own Zensical build, theme language, navigation, search
+  index and sitemap.
+- The header contains an EN/CY switch that keeps the reader on the same page
+  where a translation exists.
+- The Welsh home page carries an English notice explaining that the translations
+  were produced with an automated tool and have not yet had formal
+  native-speaker validation.
+
+The Welsh source mirrors the English paths under `i18n/cy/docs/`. Missing files
+fall back to the English source. To add a language:
+
+1. Add its entry to `project.extra.languages` in `zensical.toml` (code, label,
+   name, language tag, `hreflang`, URL prefix and absolute site root). This drives
+   the header switch and the `hreflang` links.
+2. Add its code and prefix to `LANGUAGES` in `i18n/build.py`.
+3. Create `i18n/<code>/site.toml` with translated metadata, navigation labels
+   and hero copy.
+4. Add translated Markdown under `i18n/<code>/docs/`.
+5. Add the English translation notice to that language's home page, using the
+   Welsh home page as the reference.
 
 The workflow in `.github/workflows/docs.yml` runs only on a push to `main`. It
-builds the site and deploys it with GitHub Pages. Before the first deployment,
-the repository's **Settings → Pages → Build and deployment → Source** must be set
-to **GitHub Actions**.
+builds all languages and deploys the assembled `site/` directory with GitHub
+Pages. Before the first deployment, the repository's
+**Settings → Pages → Build and deployment → Source** must be set to
+**GitHub Actions**.
 
 The Pages URL is <https://myrddinos.github.io>. The intended public address is
 <https://www.myrddinos.org>.

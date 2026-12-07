@@ -1,6 +1,7 @@
 {% extends "main.html" %}
 
 {% block extrahead %}
+  {{ super() }}
   <link rel="preload" as="image" href="{{ 'images/banner/hero-llyn-bochlwyd.jpg' | url }}">
 {% endblock %}
 
@@ -19,7 +20,7 @@
       <div class="mrd-hero__content">
         <p class="mrd-eyebrow">
           <span class="mrd-eyebrow__dot" aria-hidden="true"></span>
-          MyrddinOS 1.0 &ldquo;Afallon&rdquo; &middot; Pre-release
+          {{ config.extra.hero_eyebrow }}
         </p>
         <img
           class="mrd-hero__wordmark"
@@ -27,26 +28,22 @@
           alt="MyrddinOS &mdash; Merlin the Wild"
           width="1400"
           height="360">
-        <h1 id="mrd-hero-title">A desktop that feels like home.</h1>
-        <p class="mrd-hero__lede">
-          A Debian-compatible, UK &amp; Celtic nations focused operating system with the landscapes,
-          languages and layouts to match.
-        </p>
+        <h1 id="mrd-hero-title">{{ config.extra.hero_headline }}</h1>
+        <p class="mrd-hero__lede">{{ config.extra.hero_lede }}</p>
         <div class="mrd-hero__actions">
-          <a class="md-button md-button--primary" href="{{ 'download/' | url }}">Download &amp; release status</a>
-          <a class="md-button mrd-button--ghost" href="{{ 'documentation/' | url }}">Explore the documentation</a>
+          <a class="md-button md-button--primary" href="{{ 'download/' | url }}">{{ config.extra.hero_cta_download }}</a>
+          <a class="md-button mrd-button--ghost" href="{{ 'documentation/' | url }}">{{ config.extra.hero_cta_docs }}</a>
         </div>
-        <ul class="mrd-facts" aria-label="MyrddinOS at a glance">
-          <li><strong>Debian 13</strong><span>trixie base</span></li>
-          <li><strong>XFCE 4.20</strong><span>fast and familiar</span></li>
-          <li><strong>9 regions</strong><span>daily wallpapers</span></li>
-          <li><strong>Zero</strong><span>telemetry</span></li>
+        <ul class="mrd-facts" aria-label="{{ config.extra.hero_facts_aria }}">
+          {% for fact in config.extra.hero_facts %}
+            <li><strong>{{ fact.value }}</strong><span>{{ fact.label }}</span></li>
+          {% endfor %}
         </ul>
       </div>
     </div>
     <p class="mrd-hero__credit">
       Llyn Bochlwyd, Eryri &middot;
-      <a href="{{ 'credits/' | url }}">Photo: Julian Herzog, CC BY 4.0</a>
+      <a href="{{ 'credits/' | url }}">{{ config.extra.hero_credit_label }}: Julian Herzog, CC BY 4.0</a>
     </p>
   </section>
 {% endblock %}

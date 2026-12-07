@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% set p = page.url | default('') %}
+  {% if p == '.' or p == 'index.html' %}{% set p = '' %}{% endif %}
+  {% if p and p[0] == '/' %}{% set p = p[1:] %}{% endif %}
+  {% for language in config.extra.languages %}
+    <link rel="alternate" hreflang="{{ language.hreflang }}" href="{{ language.site_root }}{{ p }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ config.extra.languages[0].site_root }}{{ p }}">
+{% endblock %}
