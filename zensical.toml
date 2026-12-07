@@ -1,0 +1,110 @@
+[project]
+site_name = "MyrddinOS"
+site_url = "https://www.myrddinos.org/"
+site_description = "MyrddinOS is a Debian-compatible, UK-focused desktop operating system with a familiar desktop, regional languages and landscapes, and privacy-respecting defaults."
+site_author = "Bilberry Software Ltd"
+copyright = "&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Content <a href=\"/license/\">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href=\"/credits/\">Credits</a>"
+
+nav = [
+  { "Home" = "index.md" },
+  { "About" = "about.md" },
+  { "Download" = "download.md" },
+  { "Documentation" = [
+    { "Overview" = "documentation/index.md" },
+    { "Getting started" = "documentation/getting-started.md" },
+    { "Architecture" = "documentation/architecture.md" },
+    { "Security and privacy" = "documentation/security.md" },
+    { "Building the image" = "documentation/building.md" },
+    { "Customisation" = "documentation/customisation.md" },
+    { "Release process" = "documentation/release.md" },
+  ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+
+[project.theme]
+custom_dir = "overrides"
+logo = "images/branding/myrddinos-logo.svg"
+favicon = "images/branding/myrddinos-logo.svg"
+language = "en"
+# Use the operating system's own fonts. This avoids third-party font requests
+# and matches the MyrddinOS desktop's generic sans-serif stack.
+font = false
+features = [
+  "announce.dismiss",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+# Automatic light / dark mode, using the MyrddinOS palette in extra.css.
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/myrddinos"
+name = "MyrddinOS on GitHub"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

@@ -1,0 +1,56 @@
+{% extends "main.html" %}
+
+{% block extrahead %}
+  <link rel="preload" as="image" href="{{ 'images/banner/hero-llyn-bochlwyd.jpg' | url }}">
+{% endblock %}
+
+{% block hero %}
+  <section class="mrd-hero" aria-labelledby="mrd-hero-title">
+    <div class="mrd-hero__media" aria-hidden="true">
+      <img
+        src="{{ 'images/banner/hero-llyn-bochlwyd.jpg' | url }}"
+        alt=""
+        width="1920"
+        height="960"
+        fetchpriority="high"
+        decoding="async">
+    </div>
+    <div class="mrd-hero__inner md-grid">
+      <div class="mrd-hero__content">
+        <p class="mrd-eyebrow">
+          <span class="mrd-eyebrow__dot" aria-hidden="true"></span>
+          MyrddinOS 1.0 &ldquo;Afallon&rdquo; &middot; Pre-release
+        </p>
+        <img
+          class="mrd-hero__wordmark"
+          src="{{ 'images/branding/myrddinos-wordmark.svg' | url }}"
+          alt="MyrddinOS &mdash; Merlin the Wild"
+          width="1400"
+          height="360">
+        <h1 id="mrd-hero-title">A desktop that feels like home.</h1>
+        <p class="mrd-hero__lede">
+          A Debian-compatible, UK-focused operating system with the landscapes,
+          languages and layouts to match.
+        </p>
+        <div class="mrd-hero__actions">
+          <a class="md-button md-button--primary" href="{{ 'download/' | url }}">Download &amp; release status</a>
+          <a class="md-button mrd-button--ghost" href="{{ 'documentation/' | url }}">Explore the documentation</a>
+        </div>
+        <ul class="mrd-facts" aria-label="MyrddinOS at a glance">
+          <li><strong>Debian 13</strong><span>trixie base</span></li>
+          <li><strong>XFCE 4.20</strong><span>fast and familiar</span></li>
+          <li><strong>9 regions</strong><span>daily wallpapers</span></li>
+          <li><strong>Zero</strong><span>telemetry</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="mrd-hero__credit">
+      Llyn Bochlwyd, Eryri &middot;
+      <a href="{{ 'credits/' | url }}">Photo: Julian Herzog, CC BY 4.0</a>
+    </p>
+  </section>
+{% endblock %}
+
+{% block content %}
+  {{ page.content }}
+{% endblock %}

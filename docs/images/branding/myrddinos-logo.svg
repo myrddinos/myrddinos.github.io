@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">MyrddinOS logo</title>
+  <desc id="desc">A mountain-shaped M beneath a four-point star, in deep green and copper.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1c17"/>
+      <stop offset="0.55" stop-color="#102f28"/>
+      <stop offset="1" stop-color="#17463b"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d7a68"/>
+      <stop offset="1" stop-color="#1f4b3f"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f7f4"/>
+      <stop offset="1" stop-color="#c9dcd4"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#bg)" stroke="url(#rim)" stroke-width="5"/>
+  <circle cx="256" cy="258" r="188" fill="none" stroke="#c98b4b" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M256 96 L264 124 L292 132 L264 140 L256 168 L248 140 L220 132 L248 124 Z" fill="#e8c07a"/>
+  <path d="M120 374 L198 218 L256 300 L314 218 L392 374" fill="none" stroke="#0a1c17" stroke-opacity="0.55" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 374 L198 218 L256 300 L314 218 L392 374" fill="none" stroke="url(#peak)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 374 L198 218 L256 300 L314 218 L392 374" fill="none" stroke="#c98b4b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95"/>
+  <path d="M146 386 H366" stroke="#3d7a68" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="146" cy="386" r="7" fill="#c98b4b"/>
+  <circle cx="366" cy="386" r="7" fill="#c98b4b"/>
+</svg>
