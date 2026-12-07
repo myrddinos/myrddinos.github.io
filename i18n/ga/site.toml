@@ -1,0 +1,41 @@
+site_description = "Is córas oibriúcháin deisce é MyrddinOS atá comhoiriúnach le Debian agus dírithe ar an Ríocht Aontaithe agus ar na náisiúin Cheilteacha, le deasc aithnidiúil, teangacha agus tírdhreacha réigiúnacha, agus réamhshocruithe a urramaíonn príobháideacht."
+copyright = '&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Ábhar <a href="/ga/license/">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href="/ga/credits/">Creidiúintí</a>'
+theme_language = "ga"
+
+[nav]
+"Home" = "Baile"
+"About" = "Maidir linn"
+"Download" = "Íoslódáil"
+"Documentation" = "Doiciméadú"
+"Overview" = "Forléargas"
+"Getting started" = "Tús a chur"
+"Architecture" = "Ailtireacht"
+"Security and privacy" = "Slándáil agus príobháideacht"
+"Building the image" = "An íomhá a thógáil"
+"Customisation" = "Saincheapadh"
+"Release process" = "Próiseas scaoilte"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Réamhscaoileadh"
+headline = "Deasc a bhraitheann cosúil le baile."
+lede = "Córas oibriúcháin atá comhoiriúnach le Debian agus dírithe ar an Ríocht Aontaithe agus ar na náisiúin Cheilteacha, leis na tírdhreacha, na teangacha agus na leaganacha amach a oireann dóibh."
+cta_download = "Íoslódáil agus stádas an scaoilte"
+cta_docs = "Féach ar an doiciméadú"
+facts_aria = "MyrddinOS ar aon amharc"
+credit_label = "Grianghraf"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "bonn trixie"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "tapa agus aithnidiúil"
+
+[[hero.facts]]
+value = "9 réigiún"
+label = "páipéir balla laethúla"
+
+[[hero.facts]]
+value = "Nialas"
+label = "teiliméadracht"

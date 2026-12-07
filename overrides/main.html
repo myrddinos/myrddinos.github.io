@@ -1,5 +1,12 @@
 {% extends "base.html" %}
 
+{% block header %}
+  {{ super() }}
+  {% if config.extra.lang != 'en' %}
+    {% include "partials/translation-notice.html" %}
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
   {{ super() }}
   {% set p = page.url | default('') %}

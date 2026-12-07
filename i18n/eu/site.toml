@@ -1,0 +1,41 @@
+site_description = "MyrddinOS Debianekin bateragarria den mahaigaineko sistema eragilea da, Erresuma Batuan eta zelta nazioetan zentratua, mahaigain ezagun batekin, eskualdeko hizkuntzak eta paisaiak, eta pribatutasuna errespetatzen duten balio lehenetsiak."
+copyright = '&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Edukia <a href="/eu/license/">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href="/eu/credits/">Kredituak</a>'
+theme_language = "eu"
+
+[nav]
+"Home" = "Hasiera"
+"About" = "Honi buruz"
+"Download" = "Deskargatu"
+"Documentation" = "Dokumentazioa"
+"Overview" = "Ikuspegi orokorra"
+"Getting started" = "Hasten"
+"Architecture" = "Arkitektura"
+"Security and privacy" = "Segurtasuna eta pribatutasuna"
+"Building the image" = "Irudia eraikitzea"
+"Customisation" = "Pertsonalizazioa"
+"Release process" = "Argitalpen prozesua"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Aurreargitalpena"
+headline = "Etxea bezala sentitzen den mahaigaina."
+lede = "Debianekin bateragarria den eta Erresuma Batuan eta zelta nazioetan zentratutako sistema eragilea, dagozkion paisaiak, hizkuntzak eta diseinuekin."
+cta_download = "Deskargatu eta argitalpenaren egoera"
+cta_docs = "Arakatu dokumentazioa"
+facts_aria = "MyrddinOS begi-kolpe batean"
+credit_label = "Argazkia"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "trixie oinarria"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "azkarra eta ezaguna"
+
+[[hero.facts]]
+value = "9 eskualde"
+label = "eguneko horma-paperak"
+
+[[hero.facts]]
+value = "Zero"
+label = "telemetria"

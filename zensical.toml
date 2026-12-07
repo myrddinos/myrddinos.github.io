@@ -108,6 +108,60 @@ hreflang = "cy"
 prefix = "/cy/"
 site_root = "https://www.myrddinos.org/cy/"
 
+[[project.extra.languages]]
+code = "kw"
+label = "KW"
+name = "Kernewek"
+lang = "kw"
+hreflang = "kw"
+prefix = "/kw/"
+site_root = "https://www.myrddinos.org/kw/"
+
+[[project.extra.languages]]
+code = "gv"
+label = "GV"
+name = "Gaelg"
+lang = "gv"
+hreflang = "gv"
+prefix = "/gv/"
+site_root = "https://www.myrddinos.org/gv/"
+
+[[project.extra.languages]]
+code = "br"
+label = "BR"
+name = "Brezhoneg"
+lang = "br"
+hreflang = "br"
+prefix = "/br/"
+site_root = "https://www.myrddinos.org/br/"
+
+[[project.extra.languages]]
+code = "eu"
+label = "EU"
+name = "Euskara"
+lang = "eu"
+hreflang = "eu"
+prefix = "/eu/"
+site_root = "https://www.myrddinos.org/eu/"
+
+[[project.extra.languages]]
+code = "ga"
+label = "GA"
+name = "Gaeilge"
+lang = "ga"
+hreflang = "ga"
+prefix = "/ga/"
+site_root = "https://www.myrddinos.org/ga/"
+
+[[project.extra.languages]]
+code = "gd"
+label = "GD"
+name = "Gàidhlig"
+lang = "gd"
+hreflang = "gd"
+prefix = "/gd/"
+site_root = "https://www.myrddinos.org/gd/"
+
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/myrddinos"

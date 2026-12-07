@@ -1,0 +1,41 @@
+site_description = "Ur reizhiad korvoiñ burev kenglotus gant Debian, troet war-zu ar Rouantelezh-Unanet hag ar broioù keltiek, gant ur burev anavezet, yezhoù ha tirlunioù rannvroel, hag arventennoù a zouj d'ar vuhez prevez."
+copyright = "&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Endalc'h <a href=\"/br/license/\">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href=\"/br/credits/\">Kredoù</a>"
+theme_language = "br"
+
+[nav]
+"Home" = "Degemer"
+"About" = "Diwar-benn"
+"Download" = "Pellgargañ"
+"Documentation" = "Teuliadur"
+"Overview" = "Gweledva hollek"
+"Getting started" = "Kregiñ gant an traoù"
+"Architecture" = "Arkitektouriezh"
+"Security and privacy" = "Surolded ha buhez prevez"
+"Building the image" = "Sevel ar skeudenn"
+"Customisation" = "Personeladur"
+"Release process" = "Argerzh an embannadur"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Kent-embann"
+headline = "Ur burev evel er gêr."
+lede = "Ur reizhiad korvoiñ kenglotus gant Debian, troet war-zu ar Rouantelezh-Unanet hag ar broioù keltiek, gant an tirlunioù, ar yezhoù hag ar c'hempennadurioù a glot."
+cta_download = "Pellgargañ ha stad an embannadur"
+cta_docs = "Furchal an teuliadur"
+facts_aria = "MyrddinOS en ul sell"
+credit_label = "Luc'hskeudenn"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "diazez trixie"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "buan hag anavezet"
+
+[[hero.facts]]
+value = "9 rannvro"
+label = "papelioù-moger pemdeziek"
+
+[[hero.facts]]
+value = "Mann"
+label = "telemetriezh"

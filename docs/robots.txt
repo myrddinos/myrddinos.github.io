@@ -3,3 +3,9 @@ Allow: /
 
 Sitemap: https://www.myrddinos.org/sitemap.xml
 Sitemap: https://www.myrddinos.org/cy/sitemap.xml
+Sitemap: https://www.myrddinos.org/kw/sitemap.xml
+Sitemap: https://www.myrddinos.org/gv/sitemap.xml
+Sitemap: https://www.myrddinos.org/br/sitemap.xml
+Sitemap: https://www.myrddinos.org/eu/sitemap.xml
+Sitemap: https://www.myrddinos.org/ga/sitemap.xml
+Sitemap: https://www.myrddinos.org/gd/sitemap.xml

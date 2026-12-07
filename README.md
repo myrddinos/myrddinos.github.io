@@ -34,8 +34,8 @@ Open <http://localhost:8000>. The English site is at `/` and the Welsh site is a
 `/cy/`.
 
 For English-only live editing, `zensical serve` still works; it does not run the
-translation staging or assemble `/cy/`. Use the build script when you need to
-review the complete bilingual site.
+translation staging or assemble the translated sites. Use the build script when
+you need to review the complete multilingual site.
 
 ## Repository layout
 
@@ -47,10 +47,12 @@ docs/                     English Markdown source, branding assets and styles
   stylesheets/extra.css   Brand palette, hero and product-page styles
 i18n/
   build.py                Builds each language and assembles one Pages artifact
-  cy/
-    site.toml             Welsh metadata, navigation labels and hero copy
-    docs/                 Welsh Markdown overlaid on the English source
-overrides/                Zensical template overrides (home page, header, hreflang)
+  <code>/
+    site.toml             Metadata, navigation labels and hero copy
+    docs/                 Translated Markdown overlaid on the English source
+    overrides/partials/languages/<code>.html
+                          UI translations when not bundled with Zensical
+overrides/                Zensical template overrides (home page, header, notices, hreflang)
 .github/workflows/docs.yml  Main-branch build and GitHub Pages deployment
 zensical.toml             Base site configuration and navigation
 ```
@@ -60,27 +62,37 @@ zensical.toml             Base site configuration and navigation
 The site uses one repository, one domain and one assembled deployment:
 
 - **English** is the default language at `/`.
-- **Welsh** is built at `/cy/`.
+- The translated sites are built at `/<language>/`:
+  - Welsh: `/cy/`
+  - Cornish: `/kw/`
+  - Manx: `/gv/`
+  - Breton: `/br/`
+  - Basque: `/eu/`
+  - Irish: `/ga/`
+  - Scots Gaelic: `/gd/`
 - Each language has its own Zensical build, theme language, navigation, search
   index and sitemap.
-- The header contains an EN/CY switch that keeps the reader on the same page
+- The header contains a language menu that keeps the reader on the same page
   where a translation exists.
-- The Welsh home page carries an English notice explaining that the translations
-  were produced with an automated tool and have not yet had formal
+- Every non-English page includes a common English translation notice at the top,
+  from `overrides/partials/translation-notice.html`. It explains that the
+  translations were produced with an automated tool and have not yet had formal
   native-speaker validation.
 
-The Welsh source mirrors the English paths under `i18n/cy/docs/`. Missing files
-fall back to the English source. To add a language:
+Each language source mirrors the English paths under `i18n/<code>/docs/`. Missing
+files fall back to the English source. To add a language:
 
 1. Add its entry to `project.extra.languages` in `zensical.toml` (code, label,
    name, language tag, `hreflang`, URL prefix and absolute site root). This drives
-   the header switch and the `hreflang` links.
+   the language menu and the `hreflang` links.
 2. Add its code and prefix to `LANGUAGES` in `i18n/build.py`.
 3. Create `i18n/<code>/site.toml` with translated metadata, navigation labels
    and hero copy.
 4. Add translated Markdown under `i18n/<code>/docs/`.
-5. Add the English translation notice to that language's home page, using the
-   Welsh home page as the reference.
+5. If Zensical does not bundle that language's interface translation, add
+   `i18n/<code>/overrides/partials/languages/<code>.html` with a translated
+   `t(key)` macro. Welsh and Basque are bundled; the other supported languages
+   are not.
 
 The workflow in `.github/workflows/docs.yml` runs only on a push to `main`. It
 builds all languages and deploys the assembled `site/` directory with GitHub

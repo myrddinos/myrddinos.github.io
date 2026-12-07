@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the English and Welsh MyrddinOS sites into one GitHub Pages artifact.
+"""Build the English and translated MyrddinOS sites into one GitHub Pages artifact.
 
-The English site is built from docs/ at the site root. The Welsh site is built
-from a staged copy of docs/ with i18n/cy/docs/ overlaid, and written to /cy/.
+The English site is built from docs/ at the site root. Each translated site is
+built from a staged copy of docs/ with i18n/<code>/docs/ overlaid, and written to
+/<code>/.
 
 Each language gets its own Zensical config, theme language, navigation, search
 index and sitemap. The final site directory is assembled for a single Pages
@@ -35,6 +36,12 @@ SITE_ORIGIN = "https://www.myrddinos.org"
 LANGUAGES = [
     {"code": "en", "name": "English", "prefix": "/"},
     {"code": "cy", "name": "Cymraeg", "prefix": "/cy/"},
+    {"code": "kw", "name": "Kernewek", "prefix": "/kw/"},
+    {"code": "gv", "name": "Gaelg", "prefix": "/gv/"},
+    {"code": "br", "name": "Brezhoneg", "prefix": "/br/"},
+    {"code": "eu", "name": "Euskara", "prefix": "/eu/"},
+    {"code": "ga", "name": "Gaeilge", "prefix": "/ga/"},
+    {"code": "gd", "name": "Gàidhlig", "prefix": "/gd/"},
 ]
 
 

@@ -39,15 +39,25 @@
         </div>
       </div>
     </div>
-    <div class="mrd-lang-switch" role="group" aria-label="Language / Iaith">
-      {% for language in config.extra.languages %}
-        {% if language.code == config.extra.lang %}
-          <span class="mrd-lang-switch__current" aria-current="true" lang="{{ language.lang }}" title="{{ language.name }}">{{ language.label }}</span>
-        {% else %}
-          <a href="{{ language.prefix }}{{ p }}" hreflang="{{ language.hreflang }}" lang="{{ language.lang }}" title="{{ language.name }}">{{ language.label }}</a>
-        {% endif %}
-      {% endfor %}
-    </div>
+    <details class="mrd-lang-switch">
+      <summary class="mrd-lang-switch__summary" aria-label="Language / Iaith">
+        {{ config.extra.lang | upper }}
+        <svg class="mrd-lang-switch__chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </summary>
+      <ul class="mrd-lang-switch__menu">
+        {% for language in config.extra.languages %}
+          <li>
+            {% if language.code == config.extra.lang %}
+              <span class="mrd-lang-switch__item mrd-lang-switch__item--current" aria-current="true" lang="{{ language.lang }}">{{ language.name }}</span>
+            {% else %}
+              <a class="mrd-lang-switch__item" href="{{ language.prefix }}{{ p }}" hreflang="{{ language.hreflang }}" lang="{{ language.lang }}">{{ language.name }}</a>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </details>
     {% if config.theme.palette %}
       {% if not config.theme.palette is mapping %}
         {% include "partials/palette.html" %}

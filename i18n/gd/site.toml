@@ -1,0 +1,41 @@
+site_description = "Siostam-obrachaidh deasg co-chòrdail ri Debian, a' cuimseachadh air an RA agus na dùthchannan Ceilteach, le dealbhaidhean eòlach, cànanan is cruthan-tìre roinneil, agus roghainnean bunaiteach a tha a' toirt urram do dhìomhaireachd."
+copyright = '&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Susbaint <a href="/gd/license/">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href="/gd/credits/">Creideasan</a>'
+theme_language = "gd"
+
+[nav]
+"Home" = "Dachaigh"
+"About" = "Mu dhèidhinn"
+"Download" = "Luchdaich a-nuas"
+"Documentation" = "Sgrìobhainnean"
+"Overview" = "Sealladh farsaing"
+"Getting started" = "A' tòiseachadh"
+"Architecture" = "Ailtireachd"
+"Security and privacy" = "Tèarainteachd is dìomhaireachd"
+"Building the image" = "A' togail an ìomhaigh"
+"Customisation" = "Gnàthachadh"
+"Release process" = "Pròiseas sgaoileidh"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Ro-sgaoileadh"
+headline = "Deasg a bheir dhut faireachdainn na dachaigh."
+lede = "Siostam-obrachaidh co-chòrdail ri Debian a tha a' cuimseachadh air an RA agus na dùthchannan Ceilteach, le cruthan-tìre, cànanan agus dealbhaidhean a fhreagras air."
+cta_download = "Luchdaich a-nuas is inbhe an sgaoileidh"
+cta_docs = "Rannsaich na sgrìobhainnean"
+facts_aria = "MyrddinOS ann an aon sealladh"
+credit_label = "Dealbh"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "bunait trixie"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "luath is eòlach"
+
+[[hero.facts]]
+value = "9 roinnean"
+label = "pàipearan-balla làitheil"
+
+[[hero.facts]]
+value = "Neoni"
+label = "telemeatraidh"

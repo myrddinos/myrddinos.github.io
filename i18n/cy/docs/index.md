@@ -9,10 +9,6 @@ hide:
   - footer
 ---
 
-!!! warning "Translation notice"
-
-    The website translations have been achieved using an automated tool and have not yet undergone formal native-speaker validation. If you would like to help with this, we welcome [pull requests](https://github.com/myrddinos/myrddinos.github.io/pulls) from people to this project.
-
 <div class="mrd-home" markdown>
 
 <div class="mrd-intro" markdown>

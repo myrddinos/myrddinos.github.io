@@ -1,0 +1,41 @@
+site_description = "System oberi desktop kevadow gans Debian, gwrys rag an RU ha'n kenedhlow keltek, gans desktop aswonys, yethow ha tirwedhyow ranndiryel, ha settys a with prenter."
+copyright = '&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Dalgh <a href="/kw/license/">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href="/kw/credits/">Kredys</a>'
+theme_language = "kw"
+
+[nav]
+"Home" = "Tre"
+"About" = "A-dro dhyn"
+"Download" = "Iskarga"
+"Documentation" = "Dogvennaeth"
+"Overview" = "Gorsolok"
+"Getting started" = "Dalleth"
+"Architecture" = "Pensaerneth"
+"Security and privacy" = "Diogeledh ha prenter"
+"Building the image" = "Drehevel an imach"
+"Customisation" = "Adaptyans"
+"Release process" = "Process dylans"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Kyns-dylans"
+headline = "Desktop a omglyw avel tre."
+lede = "System oberi kevadow gans Debian, gwrys rag an RU ha'n kenedhlow keltek, gans tirwedhyow, yethow ha desedhansow a gesskrif."
+cta_download = "Iskarga ha studh dylans"
+cta_docs = "Hwithra an dhogvennaeth"
+facts_aria = "MyrddinOS yn unn lagas"
+credit_label = "Foto"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "sylfa trixie"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "uskis hag aswonys"
+
+[[hero.facts]]
+value = "9 ranndir"
+label = "papiryow fos dydhyel"
+
+[[hero.facts]]
+value = "Mann"
+label = "telemetreg"

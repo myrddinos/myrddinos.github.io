@@ -1,0 +1,41 @@
+site_description = "Ta MyrddinOS ny system obbree desktop ta co-reggyrt rish Debian, jeerit er y RU as ny h-ashoonyn Celtiagh, lesh desktop oayllagh, çhengaghyn as reayrtyn ardjynagh, as reighyn cadjin ta cur arrey er preevaadjys."
+copyright = '&copy; 2026 Bilberry Software Ltd &nbsp;&middot;&nbsp; Stoo <a href="/gv/license/">CC BY-SA 4.0</a> &nbsp;&middot;&nbsp; <a href="/gv/credits/">Goaill rish</a>'
+theme_language = "gv"
+
+[nav]
+"Home" = "Thie"
+"About" = "Mychione"
+"Download" = "Laadey neose"
+"Documentation" = "Doamadys"
+"Overview" = "Reayrtys"
+"Getting started" = "Goaill toshiaght"
+"Architecture" = "Ard-obbrinys"
+"Security and privacy" = "Shickyrys as preevaadjys"
+"Building the image" = "Troggal y jalloo"
+"Customisation" = "Cliaghtey"
+"Release process" = "Proses feaysley"
+
+[hero]
+eyebrow = "MyrddinOS 1.0 “Afallon” · Roie-feaysley"
+headline = "Desktop ta gennaghtyn myr thie."
+lede = "System obbree ta co-reggyrt rish Debian, ta jeerit er y RU as ny h-ashoonyn Celtiagh, lesh ny reayrtyn, ny çhengaghyn as ny cummaghyn ta co-reggyrt."
+cta_download = "Laadey neose as staidys y feaysley"
+cta_docs = "Ronsey y doamadys"
+facts_aria = "MyrddinOS er un reayrt"
+credit_label = "Fotograf"
+
+[[hero.facts]]
+value = "Debian 13"
+label = "bun trixie"
+
+[[hero.facts]]
+value = "XFCE 4.20"
+label = "tappee as oayllagh"
+
+[[hero.facts]]
+value = "9 ardjyn"
+label = "pabyryn boalley gagh laa"
+
+[[hero.facts]]
+value = "Neunhee"
+label = "telemetry"
