@@ -46,7 +46,7 @@ docs/                     English Markdown source, branding assets and styles
   images/banner/          Web-optimised site imagery
   stylesheets/extra.css   Brand palette, hero and product-page styles
 i18n/
-  build.py                Builds each language and assembles one Pages artifact
+  build.py                Builds each language and assembles one Pages artefact
   <code>/
     site.toml             Metadata, navigation labels and hero copy
     docs/                 Translated Markdown overlaid on the English source

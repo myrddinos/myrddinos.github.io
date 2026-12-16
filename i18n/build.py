@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the English and translated MyrddinOS sites into one GitHub Pages artifact.
+"""Build the English and translated MyrddinOS sites into one GitHub Pages artefact.
 
 The English site is built from docs/ at the site root. Each translated site is
 built from a staged copy of docs/ with i18n/<code>/docs/ overlaid, and written to
@@ -152,7 +152,7 @@ def main() -> int:
     for language in LANGUAGES[1:]:
         shutil.copytree(outputs[language["code"]], SITE_DIR / language["code"])
 
-    # Pages Actions serves the artifact directly, but the marker keeps the
+    # Pages Actions serves the artefact directly, but the marker keeps the
     # output safe if it is ever served by a Jekyll-based Pages build.
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
